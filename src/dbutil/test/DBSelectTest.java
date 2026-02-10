@@ -1,4 +1,4 @@
-package dbutil;
+package dbutil.test;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -6,6 +6,7 @@ import java.sql.ResultSet;
 import java.sql.Statement;
 
 public class DBSelectTest {
+
     public static void main(String[] args) {
         // Select 동작 확인
         // 연결을 위한 정보 생성
@@ -48,4 +49,5 @@ public class DBSelectTest {
             System.out.println(e.getMessage());
         }
     }
+
 }

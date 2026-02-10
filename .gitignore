@@ -1,16 +1,3 @@
-# Created by https://www.toptal.com/developers/gitignore/api/java,windows,visualstudiocode
-# Edit at https://www.toptal.com/developers/gitignore?templates=java,windows,visualstudiocode
-
-### Java ###
-# Compiled class file
-*.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
 
@@ -61,6 +48,10 @@ ehthumbs_vista.db
 
 # Recycle Bin used on file shares
 $RECYCLE.BIN/
+
+# bin 
+bin
+
 
 # Windows Installer files
 *.cab

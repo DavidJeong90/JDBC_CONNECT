@@ -3,6 +3,7 @@ package domain;
 import java.sql.Timestamp;
 
 public class PersonVO {
+
     // 멤버 변수 선언
     private long id;
     private String userId;
@@ -22,7 +23,7 @@ public class PersonVO {
     public PersonVO() {
     }
 
-    // 빌드 생성자
+    // 빌드 생성자(id, regDate, modifyDate - DB가 생성)
     public PersonVO(String userId, String userPw, String userName, String userEmail, String phone1, String phone2,
             byte age, String address1, String address2) {
         this.userId = userId;
@@ -139,4 +140,5 @@ public class PersonVO {
                 + ", phone1=" + phone1 + ", phone2=" + phone2 + ", age=" + age + ", address1=" + address1
                 + ", address2=" + address2 + ", regDate=" + regDate + ", modifyDate=" + modifyDate + "]";
     }
+
 }
